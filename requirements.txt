@@ -1,0 +1,3 @@
+cadquery
+jupyter
+jupyter-cadquery
